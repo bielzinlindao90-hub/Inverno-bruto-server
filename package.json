@@ -1,0 +1,10 @@
+{
+  "name": "inverno-bruto-multiplayer-prototipo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Servidor WebSocket de teste para o multiplayer de Inverno Bruto",
+  "main": "server.js",
+  "scripts": {"start": "node server.js"},
+  "engines": {"node": ">=20"},
+  "dependencies": {"ws": "^8.18.0"}
+}
